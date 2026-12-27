@@ -5,5 +5,3 @@ print("emma appered",s.count("emma"),"times ")
 
 
 
-s = "Python is easy. Python is powerful. Python is popular."
-print(s.count("Python"))
